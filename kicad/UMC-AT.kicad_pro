@@ -34,9 +34,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.762,
-          "height": 1.524,
-          "width": 1.524
+          "drill": 0.0,
+          "height": 1.0,
+          "width": 1.0
         },
         "silk_line_width": 0.15239999999999998,
         "silk_text_italic": false,
@@ -45,7 +45,7 @@
         "silk_text_thickness": 0.15239999999999998,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.0
         }
       },
       "diff_pair_dimensions": [
@@ -65,7 +65,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "error",
+        "courtyards_overlap": "ignore",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
         "drill_out_of_range": "error",
@@ -93,7 +93,7 @@
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -214,7 +214,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -222,15 +222,15 @@
         2
       ],
       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         2,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        2,
         2,
         2,
         2
@@ -242,7 +242,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         1,
         0,
@@ -251,12 +251,12 @@
       ],
       [
         0,
-        1,
         0,
         0,
         0,
         0,
-        1,
+        0,
+        0,
         1,
         2,
         1,
@@ -270,7 +270,21 @@
         0,
         0,
         0,
-        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -285,20 +299,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      [
-        1,
-        1,
-        1,
-        1,
-        1,
-        0,
-        1,
         1,
         1,
         1,
@@ -388,7 +388,7 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
-      "global_label_dangling": "warning",
+      "global_label_dangling": "error",
       "hier_label_mismatch": "error",
       "label_dangling": "error",
       "lib_symbol_issues": "warning",
@@ -398,12 +398,12 @@
       "missing_unit": "warning",
       "multiple_net_names": "warning",
       "net_not_bus_member": "warning",
-      "no_connect_connected": "warning",
+      "no_connect_connected": "ignore",
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "pin_to_pin": "error",
+      "power_pin_not_driven": "ignore",
       "similar_labels": "warning",
       "simulation_model_issue": "error",
       "unannotated": "error",
@@ -603,24 +603,20 @@
       "CPU"
     ],
     [
-      "8b7f61a9-c71d-45e0-ae98-a9f67880756e",
-      "ISA slots"
-    ],
-    [
-      "fbf1efec-6df5-4236-adf5-034d72f22a0a",
-      "Chipset"
+      "f33f380c-f356-455e-9fa8-fdf677468ea0",
+      "Cache and TAG"
     ],
     [
       "3021c571-cd4f-43b5-ab8d-66e7432cca54",
       "DRAM"
     ],
     [
-      "f33f380c-f356-455e-9fa8-fdf677468ea0",
-      "Cache and TAG"
+      "fbf1efec-6df5-4236-adf5-034d72f22a0a",
+      "Chipset"
     ],
     [
-      "0d91cd81-8cf0-425c-b5e5-cdb2696b523c",
-      "Resistor networks"
+      "8b7f61a9-c71d-45e0-ae98-a9f67880756e",
+      "ISA slots"
     ]
   ],
   "text_variables": {}
