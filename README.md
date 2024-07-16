@@ -8,7 +8,7 @@ Theoretically, it should be fully functional if one were to assemble this, but I
 
 ![DTK 386 rev 1A PCBs](images/pem-0039u.JPG)
 
-The gerber files can be found at `/kicad/gerber`.
+The gerber files can be found at `/gerber`.
 
 Special thanks to:
 - Rigo for providing some useful footprints on his [retro kicad repo](https://github.com/rigred/kicad-retro)
