@@ -6098,7 +6098,7 @@
   (symbol (lib_id "Device:R_Network07") (at 149.86 165.1 90) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 65f7f445-d0a9-4602-811a-39ce0e8d914f)
-    (property "Reference" "RP9" (at 149.86 151.13 90)
+    (property "Reference" "RP12" (at 149.86 151.13 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "4.7K" (at 149.86 153.67 90)
